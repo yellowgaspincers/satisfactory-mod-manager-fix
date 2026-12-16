@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yellowgaspincers.github.io/satisfactory-mod-manager-fix/sitemap.xml
